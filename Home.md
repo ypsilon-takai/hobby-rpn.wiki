@@ -1,4 +1,4 @@
-# ホビーRPM電卓 Ypsilon project版 Wiki です。
+# ホビーRPN電卓 Ypsilon project版 Wiki です。
 
 Tokyo Flip Flopさんの[「ホビーRPN電卓(https://www.hobby-rpn.com/)」](https://www.hobby-rpn.com/)のファームウェアをいじって遊んでいます。
 
