@@ -17,7 +17,8 @@ AVRライタ(USBasp)を使った書き換え方法(作成中)
 既存の電卓でよくあるのがOverlayシートといって上に貼るやつですが、ホビーRPN電卓は透明版なので、下に差し込むものを作ればよさそうですね。下に入れるのでUnderlayってことで。
 
 試しに作ってみました。
-
+![シート](wiki/Home/underlay_sheet.jpg)
+![付けたところ](wiki/Home/calc_w_underlay_sheet.jpg)
 
 ## 操作について
 
