@@ -1,0 +1,26 @@
+# ホビーRPM電卓 Ypsilon project版 Wiki です。
+
+Tokyo Flip Flopさんの[「ホビーRPN電卓(https://www.hobby-rpn.com/)」](https://www.hobby-rpn.com/)のファームウェアをいじって遊んでいます。
+
+## ファームウェアの書き換えについて
+
+基板の裏から見えるチップは[Atmel(Microchip)のAVRマイコン、ATmega338p](https://www.microchip.com/wwwproducts/en/ATmega328P)です。
+このチップにはUSBインターフェースが付いていないので、ケーブル一本で手軽にとは行きませんが、チップの内容の書き換え用のISP端子がアクセスしやすい場所に出してあるので、ちょちょっとした工作とAVRライタがあればファームを書き換えることができます。
+
+AVRライタ(USBasp)を使った書き換え方法(作成中)
+
+[sh1uraさんのgithubにArduinoを使った書き込み方が紹介されています](https://github.com/sh1ura/hobby-rpn)
+
+## Underlayシート
+
+キーに複数の機能を持たせたときに表示を追加したい。
+既存の電卓でよくあるのがOverlayシートといって上に貼るやつですが、ホビーRPN電卓は透明版なので、下に差し込むものを作ればよさそうですね。下に入れるのでUnderlayってことで。
+
+試しに作ってみました。
+
+
+## 操作について
+
+未作成
+
+## 
