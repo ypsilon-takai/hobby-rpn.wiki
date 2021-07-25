@@ -26,6 +26,8 @@ Tokyo Flip Flopさんの[「ホビーRPN電卓(https://www.hobby-rpn.com/)」](h
 
 長押しの機能はキーの右側に書いてみました。 キートップに印字できないので、場所は少なくなりますね。
 
+シートのデータはリポジトリのunderlayディレクトリの中に、pdfとsvgで置いてあります。
+
 シートそのもの
 
 <img src="wiki/Home/underlay_sheet.jpg" width="200" alt="シートそのもの">
