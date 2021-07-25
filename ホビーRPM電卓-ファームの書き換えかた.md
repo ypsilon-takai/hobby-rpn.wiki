@@ -35,9 +35,9 @@ ATMEL(現Microchip)社のAVRマイコンである、**「ATmega328p」**とい�
 
 丸ピンソケットを取り付けたところです。ソケットの本来半田付けするはずの細い部分は折りとってしまいます。
 
-![付けたところ](wiki/Firm/socket1.jpg)
-![横から見たところ](wiki/Firm/socket2.jpg)
-![実際こんな感じ](wiki/Firm/socket3.jpg)
+![付けたところ](Firm/socket1.jpg)
+![横から見たところ](Firm/socket2.jpg)
+![実際こんな感じ](Firm/socket3.jpg)
 
 
 
@@ -51,7 +51,7 @@ ATMEL(現Microchip)社のAVRマイコンである、**「ATmega328p」**とい�
 
 作ったケーブルはこんな感じです。
 
-![ケーブル](wiki/Firm/cable1.jpg)
+![ケーブル](Firm/cable1.jpg)
 
 AVRライタ側の端子は通常の配置です。
 
