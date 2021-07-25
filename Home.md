@@ -2,12 +2,16 @@
 
 Tokyo Flip Flopさんの[「ホビーRPN電卓(https://www.hobby-rpn.com/)」](https://www.hobby-rpn.com/)のファームウェアをいじって遊んでいます。
 
+本家のgithubリポジトリで紹介いただきました！
+
 ## ファームウェアの書き換えについて
 
 基板の裏から見えるチップは[Atmel(Microchip)のAVRマイコン、ATmega338p](https://www.microchip.com/wwwproducts/en/ATmega328P)です。
 このチップにはUSBインターフェースが付いていないので、ケーブル一本で手軽にとは行きませんが、チップの内容の書き換え用のISP端子がアクセスしやすい場所に出してあるので、ちょちょっとした工作とAVRライタがあればファームを書き換えることができます。
 
-AVRライタ(USBasp)を使った書き換え方法(作成中)
+書き換え方については、[本家の情報を参照ください。](https://github.com/tokyoff/hobby-rpn)
+
+[[自分はICソケットを半田付けして使っています。|ホビーRPM電卓 ファームの書き換えかた]]
 
 [sh1uraさんのgithubにArduinoを使った書き込み方が紹介されています](https://github.com/sh1ura/hobby-rpn)
 
